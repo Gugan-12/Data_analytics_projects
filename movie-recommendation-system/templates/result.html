@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Recommendation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      body { font-family: Arial, sans-serif; display:flex; align-items:center; justify-content:center; height:100vh; background:#eef2ff; }
+      .card { background:white; padding:20px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.08); width:420px; text-align:center; }
+      h1{ font-size:20px; margin-bottom:10px; }
+      .movie { font-weight:700; margin-top:8px; }
+      a.button { display:inline-block; margin-top:16px; padding:10px 16px; border-radius:8px; background:#4f46e5; color:white; text-decoration:none; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Recommendation for mood: {{mood}}</h1>
+      <div>Model predicted movie: <div class="movie">{{movie_pred}}</div></div>
+      <div style="margin-top:8px;">(Also here's a random pick from the mood list: <strong>{{random_choice}}</strong>)</div>
+      <a class="button" href="/">Try another mood</a>
+    </div>
+  </body>
+</html>
